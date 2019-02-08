@@ -1,7 +1,7 @@
-###  Welcome to the SkipTheLibrary wiki!
+#  Welcome to the SkipTheLibrary wiki!
 
 
-# Team Members:
+### Team Members:
 <p>
 -Qiufeng Du <br />
 -Tymoore Jamal <br />
