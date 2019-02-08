@@ -1,1 +1,1 @@
-Page #1 of our wiki! The beginning of the end.
+Welcome to the SkipTheLibrary wiki!
