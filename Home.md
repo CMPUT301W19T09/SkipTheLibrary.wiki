@@ -3,7 +3,7 @@
 
 ### Team Members:
 <p>
-* Qiufeng Du - QFD-Felix <br />
+* Qiufeng Du - QFD-Felix 
 * Tymoore Jamal - tymoorej <br />
 * Bryn Leonard-Fortune - BrynL-F <br />
 * Logan McDonald - lwmcdona <br />
