@@ -26,3 +26,32 @@ User stories detailing rationale below.
 | User Story ID | US 01.05.01 |
 | Description | As an owner, I want to view a list of all my books, filtered by status since this allows me to quickly get an idea of what books are free and which aren't, which allows the owner to take action (retrieve, accept, lend). |
 
+| Type | Description |
+| --- | --- |
+| User Story ID | US 01.06.01 |
+| Description | As an owner, I want to view and edit a book description in my books, so that I can maintain up 
+to date information about my books. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 01.07.01 |
+| Description | As an owner, I want to delete a book in my books, so that the app does not show me owning
+books I don't actually have. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 02.01.01 |
+| Description | As an owner or borrower, I want a profile with a unique username and my contact information, 
+so that I can distinguish myself from other owners and borrowers. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 02.02.01 |
+| Description | As an owner or borrower, I want to edit the contact information in my profile, so that I can 
+maintain up to date information about myself. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 02.03.01 |
+| Description | As an owner or borrower, I want to retrieve and show the profile of a presented username, 
+so that I am able to obtain their information and contact them should I wish to.|
