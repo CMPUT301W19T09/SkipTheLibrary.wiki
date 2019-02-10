@@ -139,7 +139,7 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.4.1">US 05.04.01</h4> |
-| Description | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I may begin planning to meet the owners and borrow the books, or contact the owners to cancel the request. |
+| Description | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I may begin planning to meet the owners and borrow the books and keep track of my requests. |
 
 | Type | Description |
 | --- | --- |
