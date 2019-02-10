@@ -11,7 +11,7 @@
 
 ### Project Part 2 Deliverables
 * [Use Case Specifications](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Stories)
-* [User Interface Mockup](test.coom)
+* [User Interface Mockup](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Interface-Mockups)
 ### Project Part 3 Deliverables
 ### Project Part 4 Deliverables
 ### Project Part 5 Deliverables
