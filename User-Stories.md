@@ -124,12 +124,12 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.1.1">US 05.01.01</h4> |
-| Description | As an owner, I want to accept a request on one of my books (Any other requests are declined), so that I may borrow out my book and notify borrowers that the book is no longer available. |
+| Description | As an owner, I want to accept a request on one of my books (Any other requests are declined), so that I may lend out my book and notify borrowers that the book is no longer available. |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.2.1">US 05.02.01</h4> |
-| Description | As an owner, I want to decline a request on one of my books, so that I may notify a borrower that the book is no longer available and continue to accept additonal requests. |
+| Description | As an owner, I want to decline a request on one of my books, so that I may have agency in deciding who I am lending my books to. |
 
 | Type | Description |
 | --- | --- |
