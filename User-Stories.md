@@ -1,4 +1,4 @@
-##User stories detailing rationale below.
+## User stories detailing rationale below.
 
 ### Books
 
