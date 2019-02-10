@@ -159,6 +159,31 @@ US 09.02.01
 
 | Type | Description |
 | --- | --- |
+| User Story ID | US 04.04.01 |
+| Description | As an owner, I want to view all the requests on one of my books, so that I may compare the requests and decide which request to accept. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 05.01.01 |
+| Description | As an owner, I want to accept a request on one of my books (Any other requests are declined), so that I may borrow out my book and notify borrowers that the book is no longer available. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 05.02.01 |
+| Description | As an owner, I want to decline a request on one of my books, so that I may notify a borrower that the book is no longer available and continue to accept additonal requests. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 05.03.01 |
+| Description | As a borrower, I want to be notified of an accepted request, so that I may begin planning to meet the owner to borrow the book. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 05.04.01 |
+| Description | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I may begin planning to meet the owners and borrow the books, or contact the owners to cancel the request. |
+
+| Type | Description |
+| --- | --- |
 | User Story ID | US 06.01.01 |
 | Description | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. So I can check which printing book I borrowed and don't need to put detail information about that book by hand. |
 
