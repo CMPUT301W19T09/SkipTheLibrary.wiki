@@ -96,7 +96,7 @@ US 09.02.01
 | Type | Description |
 | --- | --- |
 | User Story ID | US 01.04.01 |
-| Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers since this makes tracking books a simpler task. It quickly allows borrowers to get an idea of where their books are. |
+| Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers since this makes tracking books a simpler task. It quickly allows owners to get an idea of where their books are. |
 
 | Type | Description |
 | --- | --- |
