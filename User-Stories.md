@@ -185,7 +185,7 @@ US 09.02.01
 | Type | Description |
 | --- | --- |
 | User Story ID | US 06.01.01 |
-| Description | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. So I can check which printing book I borrowed and don't need to put detail information about that book by hand. |
+| Description | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that I can check which printing book I borrowed and don't need to put detail information about that book by hand. |
 
 | Type | Description |
 | --- | --- |
