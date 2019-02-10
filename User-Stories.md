@@ -104,7 +104,7 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="4.1.1">US 04.01.01</h4> |
-| Description | As a borrower, I want to request a book that is not currently accepted or borrowed. This is because I want the ability to rent books that are available for renting. |
+| Description | As a borrower, I want to request a book that is not currently accepted or borrowed. This is because I want the ability to borrow books that are available for borrowing. |
 
 | Type | Description |
 | --- | --- |
