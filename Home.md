@@ -3,12 +3,20 @@
 
 ### Team Members:
 <p>
-* Qiufeng Du - QFD-Felix 
+* Qiufeng Du - QFD-Felix <br />
 * Tymoore Jamal - tymoorej <br />
 * Bryn Leonard-Fortune - BrynL-F <br />
 * Logan McDonald - lwmcdona <br />
 * Gillian Pierce - gillianpierce <br />
 * Luke Slevinsky - LukeSlev <br />
+
+* A
+* B
+* C
+* D
+* E
+* F
+* G
 </p>
 
 ### Project Part 2 Deliverables
