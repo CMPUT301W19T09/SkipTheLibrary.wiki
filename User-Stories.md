@@ -50,3 +50,18 @@ User stories detailing rationale below.
 | --- | --- |
 | User Story ID | US 02.03.01 |
 | Description | As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I am able to obtain their information and contact them should I wish to.|
+
+
+
+
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 03.01.01 |
+| Description | As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 03.02.01 |
+| Description |As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. |
+
