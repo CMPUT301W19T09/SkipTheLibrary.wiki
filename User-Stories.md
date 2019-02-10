@@ -229,5 +229,5 @@ US 09.02.01
 
 | Type | Description |
 | --- | --- |
-| User Story ID | US 09.01.01 |
+| User Story ID | US 09.02.01 |
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where I need to go to pick up the book. |
