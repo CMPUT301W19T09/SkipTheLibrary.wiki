@@ -181,3 +181,28 @@ US 09.02.01
 | --- | --- |
 | User Story ID | US 07.02.01 |
 | Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. So others people can be acknowledged that the book is available to borrow. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 08.01.01 |
+| Description | As an owner, I want to optionally attach a photograph to a book of mine, so that I can give borrowers a better idea of what the book is and help them find books visually.|
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 08.02.01 |
+| Description | As an owner, I want to delete any attached photograph for a book of mine, so that I can keep the status of the book up to date.|
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 08.03.01|
+| Description | As an owner or borrower, I want to view any attached photograph for a book, so that I can get more information on books I want to borrow and check that my information is up to date.|
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 09.01.01 |
+| Description | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to meet me to borrow my book. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 09.01.01 |
+| Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where I need to go to pick up the book. |
