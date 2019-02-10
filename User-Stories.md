@@ -58,7 +58,7 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.4.1">US 01.04.01</h4> |
-| Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers since this makes tracking books a simpler task. It quickly allows borrowers to get an idea of where their books are. |
+| Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that I can easily keep track of my books. |
 
 | Type | Description |
 | --- | --- |
