@@ -58,10 +58,10 @@ User stories detailing rationale below.
 | Type | Description |
 | --- | --- |
 | User Story ID | US 03.01.01 |
-| Description | As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. |
+| Description | As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. Using keywords allows the searcher to find the books that they need quickly, without combing through all of the available books, which saves them time and enhances their experience. |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | US 03.02.01 |
-| Description |As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status. |
+| Description |As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status since I only care about available books and I need basic information, like the description and the owner, to decide whether or not I want to borrow this book. |
 
