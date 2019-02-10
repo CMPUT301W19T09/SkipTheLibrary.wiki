@@ -7,7 +7,7 @@
 * Tymoore Jamal - tymoorej <br />
 * Bryn Leonard-Fortune - BrynL-F <br />
 * Logan McDonald - lwmcdona <br />
-* Gillian Pierce - gillianPierce <br />
+* Gillian Pierce - gillianpierce <br />
 * Luke Slevinsky - LukeSlev <br />
 </p>
 
