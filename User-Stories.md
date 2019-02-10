@@ -4,7 +4,7 @@ User stories detailing rationale below.
 | ID | Description |
 | --- | --- |
 | User Story ID | US 01.01.01 |
-| Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that as an owner gets more books, they can add them to the app. It's important that the books are described clearly and uniquely so that the users can make sure that they are getting the book that they want and that books aren't being confused for each other.|
+| Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that the owner can add them to the app. It's important that the books are described clearly and uniquely so that the users can make sure that they are getting the book that they want and that books aren't being confused for each other.|
 
 | Type | Description |
 | --- | --- |
