@@ -63,7 +63,7 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.5.1">US 01.05.01</h4> |
-| Description | As an owner, I want to view a list of all my books, filtered by status since this allows me to quickly get an idea of what books are free and which aren't, which allows the owner to take action (retrieve, accept, lend). |
+| Description | As an owner, I want to view a list of all my books, filtered by status since this allows me to quickly get an idea of what books are available and which aren't, which allows the me to take action (retrieve, accept, lend). |
 
 | Type | Description |
 | --- | --- |
