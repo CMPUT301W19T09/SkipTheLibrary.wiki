@@ -159,12 +159,12 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="7.1.1">US 07.01.01</h4> |
-| Description | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so as to document that the book is returned. |
+| Description | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that the return of the book is documented. |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="7.2.1">US 07.02.01</h4> |
-| Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that others people can acknowledge that the book is available to borrow. |
+| Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that others can see that the book is available to borrow. |
 
 | Type | Description |
 | --- | --- |
