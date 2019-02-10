@@ -16,7 +16,7 @@ US 01.06.01
 
 US 01.07.01
 
-###User profile
+### User profile
 
 US 02.01.01
 
@@ -24,13 +24,13 @@ US 02.02.01
 
 US 02.03.01
 
-###Searching
+### Searching
 
 US 03.01.01
 
 US 03.02.01
 
-###Requesting
+### Requesting
 
 US 04.01.01
 
@@ -40,7 +40,7 @@ US 04.03.01
 
 US 04.04.01
 
-###Accepting
+### Accepting
 
 US 05.01.01
 
@@ -50,7 +50,7 @@ US 05.03.01
 
 US 05.04.01
 
-###Borrowing
+### Borrowing
 
 US 06.01.01
 
@@ -58,13 +58,13 @@ US 06.02.01
 
 US 06.03.01
 
-###Returning
+### Returning
 
 US 07.01.01
 
 US 07.02.01
 
-###Photographs
+### Photographs
 
 US 08.01.01
 
@@ -72,7 +72,7 @@ US 08.02.01
 
 US 08.03.01
 
-###Location
+### Location
 
 US 09.01.01
 
