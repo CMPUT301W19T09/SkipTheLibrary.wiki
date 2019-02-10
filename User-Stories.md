@@ -40,6 +40,8 @@
 [US 09.01.01](#9.1.1)<br/>
 [US 09.02.01](#9.2.1)<br/>
 
+## Books
+
 | ID | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.1.1">US 01.01.01</h4> |
@@ -75,6 +77,8 @@
 | User Story ID | <h4 id="1.7.1">US 01.07.01</h4> |
 | Description | As an owner, I want to delete a book in my books, so that the app does not show me owning books I don't actually have. |
 
+## User Profile
+
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="2.1.1">US 02.01.01</h4> |
@@ -90,6 +94,7 @@
 | User Story ID | <h4 id="2.3.1">US 02.03.01</h4> |
 | Description | As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I am able to obtain their information and contact them should I wish to.|
 
+## Searching
 
 | Type | Description |
 | --- | --- |
@@ -100,6 +105,8 @@
 | --- | --- |
 | User Story ID | <h4 id="3.2.1">US 03.02.01</h4> |
 | Description |As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status since I only care about finding available books. |
+
+## Requesting
 
 | Type | Description |
 | --- | --- |
@@ -121,6 +128,8 @@
 | User Story ID | <h4 id="4.4.1">US 04.04.01</h4> |
 | Description | As an owner, I want to view all the requests on one of my books, so that I may compare the requests and decide which request to accept. |
 
+## Accepting
+
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.1.1">US 05.01.01</h4> |
@@ -141,6 +150,8 @@
 | User Story ID | <h4 id="5.4.1">US 05.04.01</h4> |
 | Description | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I may begin planning to meet the owners and borrow the books and keep track of my requests. |
 
+## Borrowing
+
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="6.1.1">US 06.01.01</h4> |
@@ -156,6 +167,8 @@
 | User Story ID | <h4 id="6.3.1">US 06.03.01</h4> |
 | Description | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can keep track of my borrowed books. |
 
+## Returning
+
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="7.1.1">US 07.01.01</h4> |
@@ -165,6 +178,8 @@
 | --- | --- |
 | User Story ID | <h4 id="7.2.1">US 07.02.01</h4> |
 | Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that others can see that the book is available to borrow. |
+
+## Photographs
 
 | Type | Description |
 | --- | --- |
@@ -180,6 +195,8 @@
 | --- | --- |
 | User Story ID | <h4 id="8.3.1">US 08.03.01</h4>|
 | Description | As an owner or borrower, I want to view any attached photograph for a book, so that I can get more information on the book I want to borrow and check that my information is up to date.|
+
+## Location
 
 | Type | Description |
 | --- | --- |
