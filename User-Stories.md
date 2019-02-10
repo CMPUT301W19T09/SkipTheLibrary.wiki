@@ -174,12 +174,12 @@
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="8.2.1">US 08.02.01</h4> |
-| Description | As an owner, I want to delete any attached photograph for a book of mine, so that I can keep the status of the book up to date.|
+| Description | As an owner, I want to delete any attached photograph for a book of mine, so that I can keep the photos of the book up to date.|
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="8.3.1">US 08.03.01</h4>|
-| Description | As an owner or borrower, I want to view any attached photograph for a book, so that I can get more information on books I want to borrow and check that my information is up to date.|
+| Description | As an owner or borrower, I want to view any attached photograph for a book, so that I can get more information on the book I want to borrow and check that my information is up to date.|
 
 | Type | Description |
 | --- | --- |
