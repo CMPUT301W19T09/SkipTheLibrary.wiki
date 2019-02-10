@@ -156,3 +156,28 @@ US 09.02.01
 | --- | --- |
 | User Story ID | US 04.03.01 |
 | Description | As an owner, I want to be notified of a request. This is so I can know when a borrower requests to borrow one of my books. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 06.01.01 |
+| Description | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. So I can check which printing book I borrowed and don't need to put detail information about that book by hand. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 06.02.01 |
+| Description | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. So I do not need to keep in mind about which book I already borrowed. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 06.03.01 |
+| Description | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. So I can avoiding borrowing the same book. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 07.01.01 |
+| Description | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. So the book owner could be inform that the book is returned and others can borrow the book. |
+
+| Type | Description |
+| --- | --- |
+| User Story ID | US 07.02.01 |
+| Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available. So others people can be acknowledged that the book is available to borrow. |
