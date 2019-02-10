@@ -142,28 +142,17 @@ US 09.02.01
 | User Story ID | US 03.02.01 |
 | Description |As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status since I only care about available books and I need basic information, like the description and the owner, to decide whether or not I want to borrow this book. |
 
+| Type | Description |
+| --- | --- |
+| User Story ID | US 04.01.01 |
+| Description | As a borrower, I want to request a book that is not currently accepted or borrowed. This is because I want the ability to rent books that are available for renting. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID | US 08.01.01 |
-| Description | As an owner, I want to optionally attach a photograph to a book of mine, so that I can give borrowers a better idea of what the book is and help them find books visually.|
+| User Story ID | US 04.02.01 |
+| Description | As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. This is so I can keep track of the books I have requested and who owns these books. |
 
 | Type | Description |
 | --- | --- |
-| User Story ID | US 08.02.01 |
-| Description | As an owner, I want to delete any attached photograph for a book of mine, so that I can keep the status of the book up to date.|
-
-| Type | Description |
-| --- | --- |
-| User Story ID | US 08.03.01|
-| Description | As an owner or borrower, I want to view any attached photograph for a book, so that I can get more information on books I want to borrow and check that my information is up to date.|
-
-| Type | Description |
-| --- | --- |
-| User Story ID | US 09.01.01 |
-| Description | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to meet me to borrow my book. |
-
-| Type | Description |
-| --- | --- |
-| User Story ID | US 09.01.01 |
-| Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where I need to go to pick up the book. |
+| User Story ID | US 04.03.01 |
+| Description | As an owner, I want to be notified of a request. This is so I can know when a borrower requests to borrow one of my books. |
