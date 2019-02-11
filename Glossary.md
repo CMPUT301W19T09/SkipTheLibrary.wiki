@@ -97,19 +97,28 @@ A rating, defined by other users, which indicates how "good" the user is as a bo
 A user's primary photo.
 ### Contact Information
 A set of data which allows another user to contact the user. This includes the user's email adress and phone number.
+
 ## Views
 
+
 ### Login Screen
+This screen allows the the user to input their username or email and password to sign in to the app. From this screen, a button is available to register a new user.
 
 ### Register Screen
+This screen is the screen the user uses to create an account on the app. It allows the user to add their information, such as their the Profile Picture, Username, Name, Owner Rating, Borrower Rating, Profile Picture and Contact Information.
 
 ### Home Screen
+This screen is the landing page for the app, and is the first page the users will see when they log into the app. It contains a navigation bar to allow the user to switch between acting as a user or borrower. It also displays notifications.
 
 ### Owner Book List Screen
+This screen allows the owner to see a list of all the books currently related to them that they own. It is sorted by the  and Available, Requested, Accepted and Borrowed owner categories and statuses.
 
 ### Borrower Book List Screen
+This screen allows the borrowers to see a list of all the books currently related to them that they do not own. It is sorted by the Requested, Accepted, and Borrowing borrower categories.
 
 ### Search For Books Screen
+This screen allows the borrower to search for books using keywords. It contains a list of relevant books and a search bar.
+
 ### Add Book Screen
 The add book screen allows an owner to add a new book to their list of owned books. This includes a scan button that allows the user to scan the book, and the fields including ISBN, Title, Author, Synopsis, Rating, Main Photo, and Book Photos that the owner can edit. 
 
