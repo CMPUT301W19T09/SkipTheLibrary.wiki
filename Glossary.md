@@ -7,23 +7,23 @@ Any person who is using SkipTheLibrary. A user can be a borrower, an owner, or b
 ### Borrower
 A user who either wishes to borrow a book or currently is borrowing a book.
 ### Owner
-
+A user who owns books and is willing to lend the book out.
 ## Book Profile
 
 ### Book
-
+A physical collection of pages which are composed of written words. A book has an ISBN, a title, an author, a synopsis, a book rating, and a collection (possibly empty) of photos.
 ### ISBN
-
+International Standard Book Number. This number uniquely identifies a book. 
 ### Title
-
+A short collection of words which represents a book.
 ### Author
-
+The individual(s) who wrote the book.
 ### Synopsis
-
+A description/summary of the book.
 ### Book Rating
-
+A subjective rating determining how enjoyable the book is to read.
 ### Book Photos
-
+Photos which are associated with a specific book.
 ### Cover Photo
 
 ## Process
