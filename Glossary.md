@@ -42,6 +42,8 @@
 
 ### Deny Request
 
+### Scan
+
 ## Book Status
 
 ### Available
