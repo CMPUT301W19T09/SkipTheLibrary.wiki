@@ -46,45 +46,45 @@
 | --- | --- |
 | User Story ID | <h4 id="1.1.1">US 01.01.01</h4> |
 | Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that I can add them to the app. It's important that the books are described clearly and uniquely so that they can be easily distinguishable.|
-| Story Points| |
+| Story Points| 3 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.2.1">US 01.02.01</h4> |
 | Description | As an owner, I want the book description by scanning it off the book (at least the ISBN) since this would avoid the hassle of manually recording this information.|
-| Story Points| |
+| Story Points| 13 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID |<h4 id="1.3.1"> US 01.03.01</h4> |
 | Description | As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed since having set statuses helps with the management of these books, as well as clearly indicating to owners and borrowers the availability and state of the books. |
-| Story Points| |
+| Story Points| 1 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.4.1">US 01.04.01</h4> |
 | Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that I can easily keep track of my books. |
-| Story Points| |
+| Story Points| 5 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.5.1">US 01.05.01</h4> |
 | Description | As an owner, I want to view a list of all my books, filtered by status since this allows me to quickly get an idea of what books are available and which aren't, which allows the me to take action (retrieve, accept, lend). |
-| Story Points| |
+| Story Points| 5 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.6.1">US 01.06.01</h4> |
 | Description | As an owner, I want to view and edit a book description in my books, so that I can maintain up to date information about my books. |
-| Story Points| |
+| Story Points| 2 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="1.7.1">US 01.07.01</h4> |
 | Description | As an owner, I want to delete a book in my books, so that the app does not show me owning books I don't actually have. |
-| Story Points| |
+| Story Points| 1 |
 
 
 ## User Profile
@@ -93,21 +93,21 @@
 | --- | --- |
 | User Story ID | <h4 id="2.1.1">US 02.01.01</h4> |
 | Description | As an owner or borrower, I want a profile with a unique username and my contact information, so that I can distinguish myself from other owners and borrowers. |
-| Story Points| |
+| Story Points| 5 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="2.2.1">US 02.02.01</h4> |
 | Description | As an owner or borrower, I want to edit the contact information in my profile, so that I can maintain up to date information about myself. |
-| Story Points| |
+| Story Points| 2 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="2.3.1">US 02.03.01</h4> |
 | Description | As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I am able to obtain their information and contact them should I wish to.|
-| Story Points| |
+| Story Points| 3 |
 
 
 ## Searching
@@ -116,14 +116,14 @@
 | --- | --- |
 | User Story ID | <h4 id="3.1.1">US 03.01.01</h4> |
 | Description | As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords so that books can be found quickly and easily. |
-| Story Points| |
+| Story Points| 8 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="3.2.1">US 03.02.01</h4> |
 | Description |As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status since I only care about finding available books. |
-| Story Points| |
+| Story Points| 8 |
 
 
 ## Requesting
@@ -132,28 +132,28 @@
 | --- | --- |
 | User Story ID | <h4 id="4.1.1">US 04.01.01</h4> |
 | Description | As a borrower, I want to request a book that is not currently accepted or borrowed. This is because I want the ability to borrow books that are available for borrowing. |
-| Story Points| |
+| Story Points| 8 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="4.2.1">US 04.02.01</h4> |
 | Description | As a borrower, I want to view a list of books I have requested, each book with its description, and owner username. This is so I can keep track of the books I have requested and who owns these books. |
-| Story Points| |
+| Story Points| 8 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="4.3.1">US 04.03.01</h4> |
 | Description | As an owner, I want to be notified of a request. This is so I can know when a borrower requests to borrow one of my books. |
-| Story Points| |
+| Story Points| 13 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="4.4.1">US 04.04.01</h4> |
 | Description | As an owner, I want to view all the requests on one of my books, so that I may compare the requests and decide which request to accept. |
-| Story Points| |
+| Story Points| 8 |
 
 
 ## Accepting
@@ -238,7 +238,7 @@
 | --- | --- |
 | User Story ID | <h4 id="8.2.1">US 08.02.01</h4> |
 | Description | As an owner, I want to delete any attached photograph for a book of mine, so that I can keep the photos of the book up to date.|
-| Story Points| |
+| Story Points| 1 |
 
 
 | Type | Description |
@@ -254,7 +254,7 @@
 | --- | --- |
 | User Story ID | <h4 id="9.1.1">US 09.01.01</h4> |
 | Description | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to meet me to borrow my book. |
-| Story Points| |
+| Story Points| 13 |
 
 
 | Type | Description |
