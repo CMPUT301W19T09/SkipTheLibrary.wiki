@@ -162,28 +162,28 @@
 | --- | --- |
 | User Story ID | <h4 id="5.1.1">US 05.01.01</h4> |
 | Description | As an owner, I want to accept a request on one of my books (Any other requests are declined), so that I may lend out my book and notify borrowers that the book is no longer available. |
-| Story Points| |
+| Story Points| 5 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.2.1">US 05.02.01</h4> |
 | Description | As an owner, I want to decline a request on one of my books, so that I may have agency in deciding who I am lending my books to. |
-| Story Points| |
+| Story Points| 5 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.3.1">US 05.03.01</h4> |
 | Description | As a borrower, I want to be notified of an accepted request, so that I may begin planning to meet the owner to borrow the book. |
-| Story Points| |
+| Story Points| 13 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="5.4.1">US 05.04.01</h4> |
 | Description | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I may begin planning to meet the owners and borrow the books and keep track of my requests. |
-| Story Points| |
+| Story Points| 5 |
 
 
 ## Borrowing
@@ -192,21 +192,21 @@
 | --- | --- |
 | User Story ID | <h4 id="6.1.1">US 06.01.01</h4> |
 | Description | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so that I can avoid manually inputting details. |
-| Story Points| |
+| Story Points| 13 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="6.2.1">US 06.02.01</h4> |
 | Description | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so that the acceptance of the book is documented. |
-| Story Points| |
+| Story Points| 13 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="6.3.1">US 06.03.01</h4> |
 | Description | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so that I can keep track of my borrowed books. |
-| Story Points| |
+| Story Points| 5 |
 
 
 ## Returning
@@ -215,14 +215,14 @@
 | --- | --- |
 | User Story ID | <h4 id="7.1.1">US 07.01.01</h4> |
 | Description | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that the return of the book is documented. |
-| Story Points| |
+| Story Points| 13 |
 
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="7.2.1">US 07.02.01</h4> |
 | Description | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so that others can see that the book is available to borrow. |
-| Story Points| |
+| Story Points| 13 |
 
 
 ## Photographs
@@ -231,7 +231,7 @@
 | --- | --- |
 | User Story ID | <h4 id="8.1.1">US 08.01.01</h4> |
 | Description | As an owner, I want to optionally attach a photograph to a book of mine, so that I can give borrowers a better idea of what the book is and help them find books visually.|
-| Story Points| |
+| Story Points| 8 |
 
 
 | Type | Description |
@@ -245,7 +245,7 @@
 | --- | --- |
 | User Story ID | <h4 id="8.3.1">US 08.03.01</h4>|
 | Description | As an owner or borrower, I want to view any attached photograph for a book, so that I can get more information on the book I want to borrow and check that my information is up to date.|
-| Story Points| |
+| Story Points| 3 |
 
 
 ## Location
@@ -261,5 +261,5 @@
 | --- | --- |
 | User Story ID | <h4 id="9.2.1">US 09.02.01</h4> |
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where I need to go to pick up the book. |
-| Story Points| |
+| Story Points| 8 |
 
