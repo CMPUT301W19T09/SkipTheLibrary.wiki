@@ -46,13 +46,13 @@ The act of a borrower requesting and receiving a book from an owner. This act in
 ### Return
 The act of a borrower returning a book to an owner. This act includes both the owner and borrower scanning the book to confirm the return was successful.
 ### Request Book
-
+The act of a borrower asking the owner to borrow a book.
 ### Accept Request
-
+The act of an owner accepting a user's request to borrow a book. This immediately denies all other requests for that book. 
 ### Deny Request
-
+The act of rejecting a user's request to borrow a book.
 ### Scan
-
+The act of examining a book's barcode through the use of a camera, and extracting relevant data.
 ### Rating
 
 ## Book Status
