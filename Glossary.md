@@ -58,21 +58,23 @@ A number ranging from 0 to 5 which indicates the quality of the entity being rat
 ## Book Status
 
 ### Available
-
+A book is currently not borrowed nor requested by any borrower.
 ### Requested
-
+A book is currently requested by at least one borrower.
 ### Accepted
-
+The owner of the book has accepted a borrowers request to borrow the book. The book has not yet been borrowed.
 ### Borrowed
-
+The book is currently being borrowed by a borrower.
 ## Owner Lists
 
 ### Available List
-
+A list of all the owner's books which have the status of available.
 ### Borrowed List
-
+A list of all the owner's books which have the status of borrowed.
 ### Requested List
-
+A list of all the owner's books which have the status of requested.
+### Accepted List
+A list of all the owner's books which have the status of accepted.
 ## Borrower Lists
 
 ### Requested List
