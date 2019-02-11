@@ -108,15 +108,27 @@ A number ranging from 0 to 5 which indicates the quality of the entity being rat
 ### Borrower Book List Screen
 
 ### Search For Books Screen
-
 ### Add Book Screen
+The add book screen allows an owner to add a new book to their list of owned books. This includes a scan button that allows the user to scan the book, and the fields including ISBN, Title, Author, Synopsis, Rating, Main Photo, and Book Photos that the owner can edit. 
 
 ### View Profile Screen
+The view profile screen allows the user to view the Profile Picture, Username, Name, Owner Rating, Borrower Rating, Profile Picture and Contact Information of a user. If the user is viewing this screen, they can also edit these fields.
 
 ### View Book Screen
+The screen that contains a description of the book selected in the upper part of the screen and an optional lower section of the screen that allows the user to take action in the next step of their lending or borrowing. This book screen can take the form of:
+ * Basic Book Description Screen - basic screen with no lower action section.
+ * Owner’s Requested Book Screen - lower action section contains a list of the requests for this book, and allows the owner to accept or deny requests.
+ * Owner’s Hand off Book Screen - lower action section contains a map with the hand off location and a button to allow the user to scan the book.
+ * Owner’s Return Book Screen - lower action section contains information about the borrower and a button to allow the user to scan the book.
+ * Borrower’s Request Book Screen - lower action section contains button that allows borrower to request the book.
+ * Borrower’s Hand off Screen - lower action section contains a map containing the location of the hand off location and allows the borrower to scan the book to take possession of it.
+ * Borrower’s Return Book Screen - lower action section contains the owner’s contact information and a button to allow the user to scan the book.
 
 ### Popup
+A screen that appears to inform the user of important information, or to allow the user to set important information.
 
 ### Location Popup
+The popup that allows the user to set or view the location of the handoff. It contains an interactive map of the area surrounding the handoff location.
 
 ### Rating Popup
+The popup that allows the borrower or the owner to rate the owner or the borrower respectively based on their experience borrowing or lending. The popup would allow you to rate the other user on a 1 to 5 star system.
