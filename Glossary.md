@@ -34,14 +34,17 @@ A collection of personalized data (characterized primarily by a username and pas
 The act of a user creating an account.
 ### Login
 The act of a user verifying they own an account and then being allowed access into SkipTheLibrary.
+
+### Possession
+The state of having an item.
 ### Handoff Location
-
+A location where a book changes possession. This possession change can either be from owner to borrower, or borrower to owner.
 ### Notification
-
+A message which alerts the user of critical information.
 ### Borrow
-
+The act of a borrower requesting and receiving a book from an owner. This act includes both the owner and borrower scanning the book to confirm the borrow was successful.
 ### Return
-
+The act of a borrower returning a book to an owner. This act includes both the owner and borrower scanning the book to confirm the return was successful.
 ### Request Book
 
 ### Accept Request
