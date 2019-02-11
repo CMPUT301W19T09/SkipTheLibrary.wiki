@@ -25,13 +25,15 @@ A subjective rating determining how enjoyable the book is to read.
 ### Book Photos
 Photos which are associated with a specific book.
 ### Cover Photo
-
+The primary photo associated with the book.
 ## Process
 
+### Account
+A collection of personalized data (characterized primarily by a username and password) which define a user.
 ### Register
-
+The act of a user creating an account.
 ### Login
-
+The act of a user verifying they own an account and then being allowed access into SkipTheLibrary.
 ### Transfer Location
 
 ### Notification
