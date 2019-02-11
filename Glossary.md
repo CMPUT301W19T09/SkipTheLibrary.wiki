@@ -54,7 +54,7 @@ The act of rejecting a user's request to borrow a book.
 ### Scan
 The act of examining a book's barcode through the use of a camera, and extracting relevant data.
 ### Rating
-
+A number ranging from 0 to 5 which indicates the quality of the entity being rated.
 ## Book Status
 
 ### Available
