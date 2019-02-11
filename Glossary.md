@@ -1,9 +1,11 @@
+## SkipTheLibrary
+An application that connects owners of books and borrowers of books. This application is the focus of this project. 
 ## People
 
 ### User
-Test
+Any person who is using SkipTheLibrary. A user can be a borrower, an owner, or both.
 ### Borrower
-
+A user who either wishes to borrow a book or currently is borrowing a book.
 ### Owner
 
 ## Book Profile
