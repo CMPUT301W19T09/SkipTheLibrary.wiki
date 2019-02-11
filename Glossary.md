@@ -78,11 +78,11 @@ A list of all the owner's books which have the status of accepted.
 ## Borrower Lists
 
 ### Requested List
-
+A list of all the books that the borrower has requested but have not yet been accepted or denied.
 ### Accepted List
-
+A list of all the books that the borrower has requested and have been accepted by the owner.
 ### Borrowing List
-
+A list of all of the books that the borrower is currently borrowing.
 ## User Profile
 
 ### Username
