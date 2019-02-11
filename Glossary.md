@@ -86,7 +86,7 @@
 
 ### Contact Information
 
-## Screens
+## Views
 
 ### Login Screen
 
@@ -105,3 +105,7 @@
 ### View Profile Screen
 
 ### View Book Screen
+
+### Popup
+
+### Location Popup
