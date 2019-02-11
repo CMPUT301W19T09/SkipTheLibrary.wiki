@@ -30,6 +30,10 @@
 
 ### Notification
 
+### Borrow
+
+### Return
+
 ## Book Status
 
 ### Available
