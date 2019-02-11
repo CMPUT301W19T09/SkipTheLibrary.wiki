@@ -45,6 +45,12 @@
 [US 10.03.01](#10.3.1)<br/>
 [US 10.04.01](#10.4.1)<br/>
 [US 10.05.01](#10.5.1)<br/>
+### WOW - Use cases
+[UC 10.01.01](#UC10.1.1)<br/>
+[UC 10.02.01](#UC10.2.1)<br/>
+[UC 10.03.01](#UC10.3.1)<br/>
+[UC 10.04.01](#UC10.4.1)<br/>
+
 
 ## Books
 
@@ -295,3 +301,47 @@
 | User Story ID | <h4 id="10.5.1">US 10.05.01</h4> |
 | Description | As an owner, I can rate a borrower upon return of the book so that I can indicate their level of trustworthiness.  |
 
+
+| Type | Description |
+| --- | --- |
+| User Case | <h4 id="UC10.1.1">UC 10.01.01</h4> |
+| Use Case Name | Rate an Owner  |
+| Participating Actors|  Borrower |
+| Goal | Indicate the borrowers feelings on an owners quality of service |
+| Trigger | On completion of returning the book (scanning the barcode) borrower selects rate owner option |
+| Precondition | The book is returned and the borrower has an opinion on the owner |
+| Postcondition | On success the owners average rating is updated on their profile |
+| Basic Flow  | 1. System prompts borrower to enter rating between 1 and 5 <br/>2.Borrower enters rating between 1 and 5<br/>3.Systems updates owners rating<br/>4.System returns to borrowers profile |
+
+| Type | Description |
+| --- | --- |
+| User Case | <h4 id="UC10.2.1">UC 10.02.01</h4> |
+| Use Case Name | Rate an Borrower  |
+| Participating Actors|  Owner |
+| Goal | Indicate the owners feelings on a borrowers trustworthiness and level of care |
+| Trigger | On completion of returning the book (scanning the barcode) owner selects rate borrower option |
+| Precondition | The book is returned and the owner has an opinion on the borrower and the returned books condition |
+| Postcondition | On success the borrowers average rating is updated on their profile |
+| Basic Flow  | 1. System prompts owner to enter rating between 1 and 5 <br/>2.Owner enters rating between 1 and 5<br/>3.Systems updates borrower rating<br/>4.System returns to owner profile |
+
+| Type | Description |
+| --- | --- |
+| User Case | <h4 id="UC10.3.1">UC 10.03.01</h4> |
+| Use Case Name | View a user rating |
+| Participating Actors|  User |
+| Goal | Get an indication of how others feel about the user (as both a borrower and an owner)|
+| Trigger | User selects view user profile option |
+| Precondition | User wants to view another users rating |
+| Postcondition | On success the user views the other users rating|
+| Basic Flow  | 1. System shows selected users profile|
+
+| Type | Description |
+| --- | --- |
+| User Case | <h4 id="UC10.4.1">UC 10.04.01</h4> |
+| Use Case Name | View a book rating |
+| Participating Actors|  User |
+| Goal | Get an indication of how others feel about the book|
+| Trigger | User selects view book option |
+| Precondition | User wants to view a books rating|
+| Postcondition | On success the user views the books rating|
+| Basic Flow  | 1. System shows selected books info|
