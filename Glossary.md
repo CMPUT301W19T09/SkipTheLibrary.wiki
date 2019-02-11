@@ -86,17 +86,17 @@ A list of all of the books that the borrower is currently borrowing.
 ## User Profile
 
 ### Username
-
+A unique identifier which represents a user.
 ### Name
-
+A user's full name.
 ### Owner Rating
-
+A rating, defined by other users, which indicates how "good" the user is as an owner.
 ### Borrower Rating
-
+A rating, defined by other users, which indicates how "good" the user is as a borrower.
 ### Profile Picture
-
+A user's primary photo.
 ### Contact Information
-
+A set of data which allows another user to contact the user. This includes the user's email adress and phone number.
 ## Views
 
 ### Login Screen
