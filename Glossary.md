@@ -55,3 +55,17 @@
 ### Accepted List
 
 ### Borrowing List
+
+## User Profile
+
+### Username
+
+### Name
+
+### Owner Rating
+
+### Borrower Rating
+
+### Profile Picture
+
+### Contact Information
