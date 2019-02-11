@@ -46,6 +46,8 @@
 
 ### Scan
 
+### Rating
+
 ## Book Status
 
 ### Available
