@@ -26,6 +26,10 @@
 
 ## Process
 
+### Register
+
+### Login
+
 ### Transfer Location
 
 ### Notification
@@ -33,6 +37,10 @@
 ### Borrow
 
 ### Return
+
+### Accept Request
+
+### Deny Request
 
 ## Book Status
 
