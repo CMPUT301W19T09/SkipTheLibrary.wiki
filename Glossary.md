@@ -34,7 +34,7 @@ A collection of personalized data (characterized primarily by a username and pas
 The act of a user creating an account.
 ### Login
 The act of a user verifying they own an account and then being allowed access into SkipTheLibrary.
-### Transfer Location
+### Handoff Location
 
 ### Notification
 
