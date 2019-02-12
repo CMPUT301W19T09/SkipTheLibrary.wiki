@@ -280,26 +280,31 @@
 | --- | --- |
 | User Story ID | <h4 id="10.1.1">US 10.01.01</h4> |
 | Description | As a borrower or an owner, I can see the rating of a selected book so that I can know how good the book is.  |
+| Story Points| 8|
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="10.2.1">US 10.02.01</h4> |
 | Description | As a borrower, I can see the rating of an owner on their profile so that I can see the quality of their service.  |
+| Story Points| 3 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="10.3.1">US 10.03.01</h4> |
 | Description | As a owner, I can see the rating of a borrower on their profile so that I can see how trustworthy they are.  |
+| Story Points| 3 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="10.4.1">US 10.04.01</h4> |
 | Description | As a borrower, I can rate an owner upon return of the book so that I can indicate the quality of their service.  |
+| Story Points| 5 |
 
 | Type | Description |
 | --- | --- |
 | User Story ID | <h4 id="10.5.1">US 10.05.01</h4> |
 | Description | As an owner, I can rate a borrower upon return of the book so that I can indicate their level of trustworthiness.  |
+| Story Points| 5 |
 
 
 | Type | Description |
