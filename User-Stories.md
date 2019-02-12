@@ -275,7 +275,7 @@
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where I need to go to pick up the book. |
 | Story Points| 8 |
 
-## Wow Factor
+## WOW - User and Book ratings
 
 | Type | Description |
 | --- | --- |
@@ -307,6 +307,7 @@
 | Description | As an owner, I can rate a borrower upon return of the book so that I can indicate their level of trustworthiness.  |
 | Story Points| 5 |
 
+## WOW - Use cases
 
 | Type | Description |
 | --- | --- |
