@@ -275,6 +275,7 @@
 | Description | As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where I need to go to pick up the book. |
 | Story Points| 8 |
 
+## Wow Factor
 
 | Type | Description |
 | --- | --- |
