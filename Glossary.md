@@ -166,9 +166,9 @@ SOFTWARE.
 [4] Taken from Dictionary.com, https://www.dictionary.com/browse/title. Accessed Feb. 14, 2019. <br />
 [5] Adapted from Dictionary.com, https://www.dictionary.com/browse/author. Accessed Feb. 14, 2019. <br />
 [6] Adapted from Dictionary.com, https://www.dictionary.com/browse/synopsis. Accessed Feb. 14, 2019. <br />
-[7] Adapted from Collins English Dictionary, https://www.collinsdictionary.com/dictionary/english/photo_2. Accessed Feb.14, 2019.
-[8] Adapted from Dictionary.com, https://www.dictionary.com/browse/login. Accessed Feb. 14, 2019.
-[9] Adapted from Dictionary.com, https://www.dictionary.com/browse/borrow. Accessed Feb. 14, 2019.
-[10] Adapted from Dictionary.com, https://www.dictionary.com/browse/status. Accessed Feb. 14, 2019.
-[11] Adapted from Dictionary.com, https://www.dictionary.com/browse/rating. Accessed Feb. 14, 2019.
-[12] Adapted from Business Dictionary, http://www.businessdictionary.com/definition/contact.html. Accessed Feb. 14, 2019.
+[7] Adapted from Collins English Dictionary, https://www.collinsdictionary.com/dictionary/english/photo_2. Accessed Feb.14, 2019. <br />
+[8] Adapted from Dictionary.com, https://www.dictionary.com/browse/login. Accessed Feb. 14, 2019. <br />
+[9] Adapted from Dictionary.com, https://www.dictionary.com/browse/borrow. Accessed Feb. 14, 2019. <br />
+[10] Adapted from Dictionary.com, https://www.dictionary.com/browse/status. Accessed Feb. 14, 2019. <br />
+[11] Adapted from Dictionary.com, https://www.dictionary.com/browse/rating. Accessed Feb. 14, 2019. <br />
+[12] Adapted from Business Dictionary, http://www.businessdictionary.com/definition/contact.html. Accessed Feb. 14, 2019. <br />
