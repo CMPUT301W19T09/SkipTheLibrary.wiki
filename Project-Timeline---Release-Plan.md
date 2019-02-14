@@ -1,7 +1,7 @@
 ## Planned to Release in Part 4
 | User Story ID | Story Points |
 | --- | --- |
-|[US 01.01.01](../User-Stories#1.1.1)| 3
+|[US 01.01.01](User-Stories#1.1.1)| 3
 |[US 01.03.01](../User-Stories#1.3.1)| 1
 |[US 01.04.01](../User-Stories#1.4.1)| 5
 |[US 01.06.01](../User-Stories#1.6.1)| 2
