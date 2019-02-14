@@ -22,6 +22,8 @@
 |US 08.03.01| 3
 |US 09.01.01| 13
 
+### Part 4 total points:125
+
 ## Planned to release in Part 5
 | User Story ID | Story Points |
 | --- | --- |
