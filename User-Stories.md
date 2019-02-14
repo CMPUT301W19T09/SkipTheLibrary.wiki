@@ -54,9 +54,9 @@
 
 ## Books
 
-| ID | Description |
+| <h4 id="1.1.1">ID</h4> | Description |
 | --- | --- |
-| User Story ID | <h4 id="1.1.1">US 01.01.01</h4> |
+| User Story ID | US 01.01.01 |
 | Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that I can add them to the app. It's important that the books are described clearly and uniquely so that they can be easily distinguishable.|
 | Story Points| 3 |
 
