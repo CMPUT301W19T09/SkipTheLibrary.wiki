@@ -182,10 +182,10 @@ The view profile screen allows the user to view the Profile Picture, Username, N
 The screen that contains a description of the book selected in the upper part of the screen and an optional lower section of the screen that allows the user to take action in the next step of their lending or borrowing. This book screen can take the form of:
  * Basic Book Description Screen - basic screen with no lower action section.
  * Owner’s Requested Book Screen - lower action section contains a list of the requests for this book, and allows the owner to accept or deny requests.
- * Owner’s Hand off Book Screen - lower action section contains a map with the hand off location and a button to allow the user to scan the book.
+ * Owner’s Hand Off Book Screen - lower action section contains a map with the hand off location and a button to allow the user to scan the book.
  * Owner’s Return Book Screen - lower action section contains information about the borrower and a button to allow the user to scan the book.
  * Borrower’s Request Book Screen - lower action section contains button that allows borrower to request the book.
- * Borrower’s Hand off Screen - lower action section contains a map containing the location of the hand off location and allows the borrower to scan the book to take possession of it.
+ * Borrower’s Hand Off Screen - lower action section contains a map containing the location of the hand off location and allows the borrower to scan the book to take possession of it.
  * Borrower’s Return Book Screen - lower action section contains the owner’s contact information and a button to allow the user to scan the book.
 
 ### Popup
