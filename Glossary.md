@@ -197,6 +197,7 @@ The popup that allows the user to set or view the location of the handoff. It co
 ### Rating Popup
 The popup that allows the borrower or the owner to rate the owner or the borrower respectively based on their experience borrowing or lending. The popup would allow you to rate the other user on a 1 to 5 star system.
 
+## License
 
 Copyright (c) 2019 CMPUT301W19T09
 
