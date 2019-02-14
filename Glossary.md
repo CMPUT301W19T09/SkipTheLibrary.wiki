@@ -160,7 +160,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ## References
-[1] Adapted from Cambridge Dictionary, https://dictionary.cambridge.org/dictionary/english/end-user. Accessed Feb. 14, 2019.
+[1] Adapted from Cambridge Dictionary, https://dictionary.cambridge.org/dictionary/english/end-user. Accessed Feb. 14, 2019.\n
 [2] Adapted from Dictionary.com, https://www.dictionary.com/browse/borrower. Accessed Feb. 14, 2019.
 [3] Adapted from Collins English Dictionary, https://www.collinsdictionary.com/dictionary/english/owner. Accessed Feb.14, 2019.
 [4] Taken from Dictionary.com, https://www.dictionary.com/browse/title. Accessed Feb. 14, 2019.
