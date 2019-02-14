@@ -27,4 +27,20 @@
 ## Planned to release in Part 5
 | User Story ID | Story Points |
 | --- | --- |
-|US 01.07.01| 1
+|US 01.02.01| 13 
+||
+||
+||
+||
+||
+||
+||
+||
+||
+||
+||
+||
+||
+||
+
+### Part 5 total points: 110
