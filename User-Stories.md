@@ -63,6 +63,7 @@
 | --- | --- |
 | User Story ID | US 01.02.01 |
 | Description | As an owner, I want the book description by scanning it off the book (at least the ISBN) since this would avoid the hassle of manually recording this information.|
+
 | <h4 id="1.3.1">Type</h4> | Description |
 | --- | --- |
 | User Story ID | US 01.03.01 |
