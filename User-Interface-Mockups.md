@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W19T09/SkipTheLibrary/blob/master/doc/Images/Storyboard.png)
+![](https://github.com/CMPUT301W19T09/SkipTheLibrary/blob/master/doc/Images/Storyboard-Views.png)
