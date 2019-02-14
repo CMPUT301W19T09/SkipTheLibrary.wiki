@@ -54,27 +54,27 @@
 
 ## Books
 
-| <h4 id="1.1.1">ID</h4> | Description |
+| <h4 id="1.1.1">Type</h4> | Description |
 | --- | --- |
 | User Story ID | US 01.01.01 |
 | Description | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that I can add them to the app. It's important that the books are described clearly and uniquely so that they can be easily distinguishable.|
 | Story Points| 3 |
 
-| Type | Description |
+| <h4 id="1.2.1">Type</h4>| Description |
 | --- | --- |
-| User Story ID | <h4 id="1.2.1">US 01.02.01</h4> |
+| User Story ID | US 01.02.01 |
 | Description | As an owner, I want the book description by scanning it off the book (at least the ISBN) since this would avoid the hassle of manually recording this information.|
 | Story Points| 13 |
 
-| Type | Description |
+| <h4 id="1.3.1">Type</h4> | Description |
 | --- | --- |
-| User Story ID |<h4 id="1.3.1"> US 01.03.01</h4> |
+| User Story ID | US 01.03.01 |
 | Description | As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed since having set statuses helps with the management of these books, as well as clearly indicating to owners and borrowers the availability and state of the books. |
 | Story Points| 1 |
 
-| Type | Description |
+| <h4 id="1.4.1">Type</h4> | Description |
 | --- | --- |
-| User Story ID | <h4 id="1.4.1">US 01.04.01</h4> |
+| User Story ID | US 01.04.01 |
 | Description | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that I can easily keep track of my books. |
 | Story Points| 5 |
 
