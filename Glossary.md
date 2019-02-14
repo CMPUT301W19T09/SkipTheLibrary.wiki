@@ -157,7 +157,7 @@ A set of data which allows another user to contact the user. This includes the u
 ### Login Screen
 This screen allows the the user to input their username or email and password to sign in to the app. From this screen, a button is available to register a new user.
 
-### Register Screen
+### Registration Screen
 This screen is the screen the user uses to create an account on the app. It allows the user to add their information, such as their the Profile Picture, Username, Name, Owner Rating, Borrower Rating, Profile Picture and Contact Information.
 
 ### Home Screen
