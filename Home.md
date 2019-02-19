@@ -16,5 +16,7 @@
 * [Glossary](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Glossary)
 ### Project Part 3 Deliverables
 * [UML Diagram](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/UML-Diagram)
+* [Current Structure for Testing](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/test/java/com/stl/skipthelibrary)
+* [Entity Classes](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main/java/com/stl/skipthelibrary)
 ### Project Part 4 Deliverables
 ### Project Part 5 Deliverables
