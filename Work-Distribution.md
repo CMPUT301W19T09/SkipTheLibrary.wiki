@@ -53,4 +53,9 @@
 ### Felix
 * Contributed to UML diagram
 ### Tymoore
-*
+* Created initial design and Object Oriented Classes
+* Assisted in white-boarding and general Object Oriented Design
+* Helped plan general structure of UML diagram
+* Created classes from UML diagram 
+* Wrote unit tests for model classes
+* Reviewed others PRs
