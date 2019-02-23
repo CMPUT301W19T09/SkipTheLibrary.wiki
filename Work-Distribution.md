@@ -52,7 +52,10 @@
 * Contributed to brainstorming for class methods
 * Reviewed others PRs
 ### Logan
-* 
+* Assisted with general Object Oriented Design 
+* Contributed to initial design and Object Oriented Classes
+* Contributed to brainstorming for class methods
+* Created classes from UML diagram and wrote unit tests
 ### Felix
 * Contributed to initial design and Object Oriented Classes
 * Contributed to plan general structure of UML diagram
