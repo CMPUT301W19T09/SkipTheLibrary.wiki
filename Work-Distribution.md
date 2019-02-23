@@ -47,7 +47,10 @@
 * Contributed to brainstorming for class methods
 * Researched Notifications
 ### Gill
-* 
+* Assisted with general Object Oriented Design 
+* Created XML layouts
+* Contributed to brainstorming for class methods
+* Reviewed others PRs
 ### Logan
 * 
 ### Felix
