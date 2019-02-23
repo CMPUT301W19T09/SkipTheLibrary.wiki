@@ -9,17 +9,16 @@
 * Gillian Pierce - gillianpierce
 * Luke Slevinsky - LukeSlev
 
-### Work Distribution
-* [Work Distribution](google.ca)
-
 ### Project Part 2 Deliverables
 * [Use Case Specifications](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Stories)
 * [User Interface Mockup](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Interface-Mockups)
 * [Project Timeline / Release Plan](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Project-Timeline---Release-Plan)
 * [Glossary](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Glossary)
+* [Work Distribution](test.com)
 ### Project Part 3 Deliverables
 * [UML Diagram](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/UML-Diagram)
 * [Current Structure for Testing](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/test/java/com/stl/skipthelibrary)
 * [Entity Classes](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main/java/com/stl/skipthelibrary)
+* [Work Distribution](test.com)
 ### Project Part 4 Deliverables
 ### Project Part 5 Deliverables
