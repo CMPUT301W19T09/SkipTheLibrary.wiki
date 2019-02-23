@@ -54,6 +54,9 @@
 ### Logan
 * 
 ### Felix
+* Contributed to initial design and Object Oriented Classes
+* Contributed to plan general structure of UML diagram
+* Contributed to initial frame of test cases
 * Contributed to UML diagram
 ### Tymoore
 * Created initial design and Object Oriented Classes
