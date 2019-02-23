@@ -9,6 +9,9 @@
 * Gillian Pierce - gillianpierce
 * Luke Slevinsky - LukeSlev
 
+### Work Distribution
+* [Work Distribution](google.ca)
+
 ### Project Part 2 Deliverables
 * [Use Case Specifications](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Stories)
 * [User Interface Mockup](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/User-Interface-Mockups)
