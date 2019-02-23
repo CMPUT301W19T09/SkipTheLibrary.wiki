@@ -35,7 +35,7 @@
 * Conducted communicative voice call
 
 
-# Part 3
+<h1 id="part3">Part 3</h4>
 
 ### Luke
 * Assisted with white-boarding and general Object Oriented Design
