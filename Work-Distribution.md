@@ -1,4 +1,4 @@
-# Part 2
+<h1 id="part2">Part 2</h4>
 
 ### Luke
 * Contributed to the use cases / wow factor
@@ -38,7 +38,10 @@
 # Part 3
 
 ### Luke
-* 
+* Assisted with white-boarding and general Object Oriented Design
+* Helped plan general structure of UML diagram
+* Created classes from UML diagram and wrote unit tests
+* Reviewed others PRs
 ### Bryn
 * Contributed to UML diagram
 * Contributed to brainstorming for class methods
