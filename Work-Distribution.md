@@ -33,3 +33,21 @@
 * Contributed to defining user stories
 * Contributed to project task planning
 * Conducted communicative voice call
+
+
+# Part 3
+
+### Luke
+* 
+### Bryn
+* Contributed to UML diagram
+* Contributed to brainstorming for class methods
+* Researched Notifications
+### Gill
+* 
+### Logan
+* 
+### Felix
+* Contributed to UML diagram
+### Tymoore
+*
