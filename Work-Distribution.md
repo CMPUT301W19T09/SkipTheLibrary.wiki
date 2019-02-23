@@ -1,13 +1,35 @@
 # Part 2
 
-### Logan
-
-### Gillian
-
-### Bryn
-
-### Tymoore
-
 ### Luke
-
+* Contributed to the use cases / wow factor
+* Contributed to the UI storyboard
+* Contributed to defining user stories
+* Contributed to project task planning
+### Bryn
+* Contributed to the glossary
+* Contributed to the UI storyboard
+* Contributed to defining user stories
+* Contributed to project task planning
+### Gill
+* Contributed to the use cases / wow factor
+* Contributed to the UI storyboard
+* Defined UI design
+* Contributed to defining user stories
+* Contributed to project task planning
+### Logan
+* Contributed to the glossary
+* Contributed to the UI storyboard
+* Contributed to defining user stories
+* Contributed to project task planning
+* Remotely and in person communicated strongly with the team
 ### Felix
+* Contributed to the use cases / wow factor
+* Contributed to the UI storyboard
+* Contributed to defining user stories
+* Contributed to project task planning
+### Tymoore
+* Contributed to the glossary
+* Contributed to the UI storyboard
+* Contributed to defining user stories
+* Contributed to project task planning
+* Conducted communicative voice call
