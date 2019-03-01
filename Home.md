@@ -21,5 +21,5 @@
 * [Entity Classes](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main/java/com/stl/skipthelibrary)
 * [Work Distribution](Work-Distribution#part3)
 ### Project Part 4 Deliverables
-* [Work Distribution](Work-Distribution#part3)
+* [Work Distribution](Work-Distribution#part4)
 ### Project Part 5 Deliverables
