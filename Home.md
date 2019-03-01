@@ -4,7 +4,7 @@
 ### Team Members:
 * Qiufeng Du - QFD-Felix
 * Tymoore Jamal - tymoorej
-* Bryn Leonard-Fortune - hleonard
+* Bryn Leonard-Fortune - BrynL-F
 * Logan McDonald - lwmcdona
 * Gillian Pierce - gillianpierce
 * Luke Slevinsky - LukeSlev
