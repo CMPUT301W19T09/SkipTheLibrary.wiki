@@ -71,9 +71,15 @@
 * Reviewed others PRs
 
 <h1 id="part4">Part 4</h4>
+
 ### Luke
+
 ### Bryn
+
 ### Gill
+
 ### Logan
+
 ### Felix
+
 ### Tymoore
