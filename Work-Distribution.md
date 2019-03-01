@@ -69,3 +69,11 @@
 * Created classes from UML diagram 
 * Wrote unit tests for model classes
 * Reviewed others PRs
+
+<h1 id="part4">Part 4</h4>
+### Luke
+### Bryn
+### Gill
+### Logan
+### Felix
+### Tymoore
