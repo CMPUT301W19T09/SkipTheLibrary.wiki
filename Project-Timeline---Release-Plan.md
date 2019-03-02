@@ -25,8 +25,8 @@
 ### Part 4 total points: 125
 
 ## Planned to release in Part 5
-| User Story ID | Summary | Story Points |
-| --- | --- | --- |
+| User Story ID | Summary | Story Points | Completed? |
+| --- | --- | --- | --- |
 |[US 01.02.01](User-Stories#1.2.1)| Owner scans book description|13 |No
 |[US 01.05.01](User-Stories#1.5.1)| Owner view list of books filtered by status|5|No
 |[US 02.02.01](User-Stories#2.2.1)| Edit contact info|2|No
