@@ -1,6 +1,6 @@
 ## Planned to Release in Part 4
 | User Story ID | Summary | Story Points | Completed? |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 |[US 01.01.01](User-Stories#1.1.1)| Owner add books |3 |No
 |[US 01.03.01](User-Stories#1.3.1)| Book statuses|1 |No
 |[US 01.04.01](User-Stories#1.4.1)| Owner view own books|5 |No
