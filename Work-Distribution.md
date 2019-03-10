@@ -91,5 +91,10 @@
 ### Logan
 
 ### Felix
-
+* Borrower request a book
+* Owner booking hand off
+* Borrower booking hand off
+* Borrower return a book
+* Owner confirm book is returned
+* UITest (to be edited)
 ### Tymoore
