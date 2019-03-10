@@ -73,6 +73,12 @@
 <h1 id="part4">Part 4</h4>
 
 ### Luke
+* Deleting Books
+* Paired on Book Search
+* Paired on Book Filters
+* Paired on Image Carousel
+* Reviewed PRs
+* Wrote Unit tests and Intent Tests
 
 ### Bryn
 
