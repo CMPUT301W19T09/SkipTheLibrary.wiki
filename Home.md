@@ -22,6 +22,7 @@
 * [Work Distribution](Work-Distribution#part3)
 ### Project Part 4 Deliverables
 * [Code Base](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main)
+* [UML Diagram - Now with comments](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/UML-Diagram)
 * [Work Distribution](Work-Distribution#part4)
 * [Javadoc](https://cmput301w19t09.github.io/SkipTheLibrary/)
 * Updated Release Plan - still on schedule
