@@ -84,6 +84,7 @@
 * Generic Book Screen with alterable layout
 * Viewing, accepting, denying requests as owner
 * UI tests
+* Reviewed PRs
 
 ### Gill
 
