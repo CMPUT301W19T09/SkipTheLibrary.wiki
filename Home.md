@@ -21,6 +21,11 @@
 * [Entity Classes](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main/java/com/stl/skipthelibrary)
 * [Work Distribution](Work-Distribution#part3)
 ### Project Part 4 Deliverables
+* [Code Base](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main)
 * [Work Distribution](Work-Distribution#part4)
 * [Javadoc](https://cmput301w19t09.github.io/SkipTheLibrary/)
+* Updated Release Plan - still on schedule
+* [Unit Tests](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/test/java/com/stl/skipthelibrary)
+* [Intent Tests](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/androidTest/java/com/stl/skipthelibrary)
+* [Reuse Statement](Reuse-Statement)
 ### Project Part 5 Deliverables
