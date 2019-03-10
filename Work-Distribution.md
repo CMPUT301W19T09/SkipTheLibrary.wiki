@@ -81,9 +81,9 @@
 * Wrote Unit tests and Intent Tests
 
 ### Bryn
-*Generic Book Screen with alterable layout
-*Viewing, accepting, denying requests as owner
-*UI tests
+* Generic Book Screen with alterable layout
+* Viewing, accepting, denying requests as owner
+* UI tests
 
 ### Gill
 
