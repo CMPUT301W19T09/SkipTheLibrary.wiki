@@ -87,6 +87,12 @@
 * Reviewed PRs
 
 ### Gill
+* Completed ViewableImage class
+* Adding images to user profiles
+* Adding images to books
+* Paired on Image Carousel
+* Reviewed PRs
+* Wrote Intent tests
 
 ### Logan
 
