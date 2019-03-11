@@ -77,7 +77,10 @@
 * Paired on Book Search
 * Paired on Book Filters
 * Paired on Image Carousel
+* Current User Singleton
+* Paired on add book flow
 * Reviewed PRs
+* Helped update UML diagram
 * Wrote Unit tests and Intent Tests
 
 ### Bryn
