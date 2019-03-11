@@ -104,3 +104,17 @@
 * Owner confirm book is returned
 * UITest (to be edited)
 ### Tymoore
+* Setup logging in and Firebase Auth
+* Setup registering new users (enforces unique usernames)
+* Setup automatic login
+* Setup navigation between the main screens
+* Setup scanning books and receiving their details
+* Setup selecting a location on approving a request
+* Setup current location singleton
+* Setup viewing and filtering books for owners
+* Setup viewing and filtering books for borrowers
+* Setup searching for books
+* Wrote Javadoc for our classes
+* Reviewed Pull-Requests
+* Refactored code by pair programming
+* Aided with UI-Tests
