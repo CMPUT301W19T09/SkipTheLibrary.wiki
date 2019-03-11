@@ -110,7 +110,7 @@
 * Borrower booking hand off
 * Borrower return a book
 * Owner confirm book is returned
-* UITest (to be edited)
+* UITest regarding owner/borrowers handoff flow
 
 ### Tymoore
 * Setup logging in and Firebase Auth
