@@ -95,6 +95,11 @@
 * Wrote Intent tests
 
 ### Logan
+* Reviewed PRs
+* Wrote Unit Tests and Intent Tests
+* Added functionality for book requests
+* Updated UML Diagram to reflect changes
+* Added description to classes in UML diagram
 
 ### Felix
 * Borrower request a book
@@ -103,6 +108,7 @@
 * Borrower return a book
 * Owner confirm book is returned
 * UITest (to be edited)
+
 ### Tymoore
 * Setup logging in and Firebase Auth
 * Setup registering new users (enforces unique usernames)
