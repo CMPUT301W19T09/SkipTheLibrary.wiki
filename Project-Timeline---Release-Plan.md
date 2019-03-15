@@ -30,8 +30,8 @@
 |[US 01.02.01](User-Stories#1.2.1)| Owner scans book description|13 |Yes
 |[US 01.05.01](User-Stories#1.5.1)| Owner view list of books filtered by status|5|Yes
 |[US 02.02.01](User-Stories#2.2.1)| Edit contact info|2|No
-|[US 04.03.01](User-Stories#4.3.1)| Owner notified of request|13|No
-|[US 05.03.01](User-Stories#5.3.1)| Borrower notified request is accepted|13|No
+|[US 04.03.01](User-Stories#4.3.1)| Owner notified of request|13|Yes
+|[US 05.03.01](User-Stories#5.3.1)| Borrower notified request is accepted|13|Yes
 |[US 06.02.01](User-Stories#6.2.1)| Borrower receive book by scanning|13|Yes
 |[US 06.03.01](User-Stories#6.3.1)| Borrower views borrowed books|5|Yes
 |[US 07.01.01](User-Stories#7.1.1)| Borrower return book by scanning|13|Yes
