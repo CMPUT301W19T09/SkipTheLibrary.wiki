@@ -127,3 +127,17 @@
 * Reviewed Pull-Requests
 * Refactored code by pair programming
 * Aided with UI-Tests
+
+<h1 id="part5">Part 5</h4>
+
+### Luke
+
+### Bryn
+
+### Gill
+
+### Logan
+
+### Felix
+
+### Tymoore
