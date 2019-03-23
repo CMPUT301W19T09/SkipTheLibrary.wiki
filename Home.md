@@ -31,10 +31,10 @@
 * [Reuse Statement](Reuse-Statement)
 ### Project Part 5 Deliverables
 * [Code Base](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/main)
-* [UML Diagram - Now with comments](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/UML-Diagram)
+* [UML Diagram - Entity-Control-Boundary pattern](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/UML-Diagram)
 * [Work Distribution](Work-Distribution#part5)
 * [Javadoc](https://cmput301w19t09.github.io/SkipTheLibrary/)
-* [Updated Release Plan - ahead of schedule](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Project-Timeline---Release-Plan)
+* [Updated Release Plan - finished](https://github.com/CMPUT301W19T09/SkipTheLibrary/wiki/Project-Timeline---Release-Plan)
 * [Unit Tests](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/test/java/com/stl/skipthelibrary)
 * [Intent Tests](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/androidTest/java/com/stl/skipthelibrary)
 * [Reuse Statement](Reuse-Statement)
