@@ -1,4 +1,5 @@
-## Planned to Release in Part 4
+<h2 id="part4">Planned to Release in Part 4</h2>
+
 | User Story ID | Summary | Story Points | Completed? |
 | --- | --- | --- | --- |
 |[US 01.01.01](User-Stories#1.1.1)| Owner add books |3 |Yes
@@ -24,7 +25,8 @@
 
 ### Part 4 total points: 125
 
-## Planned to release in Part 5
+<h2 id="part5">Planned to Release in Part 5</h2>
+
 | User Story ID | Summary | Story Points | Completed? |
 | --- | --- | --- | --- |
 |[US 01.02.01](User-Stories#1.2.1)| Owner scans book description|13 |Yes
