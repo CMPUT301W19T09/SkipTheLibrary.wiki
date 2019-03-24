@@ -1,1 +1,1 @@
-![Error Loading Image](https://github.com/CMPUT301W19T09/SkipTheLibrary/blob/master/docs/Images/UML-diagram.png)
+![Error Loading Image](https://github.com/CMPUT301W19T09/SkipTheLibrary/blob/master/docs/Images/UML-Diagram.png)
