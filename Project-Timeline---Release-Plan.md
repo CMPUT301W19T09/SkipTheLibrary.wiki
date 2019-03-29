@@ -42,7 +42,7 @@
 |[US 10.01.01](User-Stories#10.1.1)| See book rating|8|Yes
 |[US 10.02.01](User-Stories#10.2.1)| Borrower see owner rating|3|Yes
 |[US 10.03.01](User-Stories#10.3.1)| Owner see borrower rating|3|Yes
-|[US 10.04.01](User-Stories#10.4.1)| Borrower rate owner|5|No
-|[US 10.05.01](User-Stories#10.5.1)| Owner rate borrower|5|No
+|[US 10.04.01](User-Stories#10.4.1)| Borrower rate owner|5|Yes
+|[US 10.05.01](User-Stories#10.5.1)| Owner rate borrower|5|Yes
 
 ### Part 5 total points: 110
