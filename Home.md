@@ -38,3 +38,4 @@
 * [Unit Tests](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/test/java/com/stl/skipthelibrary)
 * [Intent Tests](https://github.com/CMPUT301W19T09/SkipTheLibrary/tree/master/app/src/androidTest/java/com/stl/skipthelibrary)
 * [Reuse Statement](Reuse-Statement)
+* Video
