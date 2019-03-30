@@ -141,3 +141,9 @@
 ### Felix
 
 ### Tymoore
+* Assisted in setting up notifications
+* Reviewed PR requests
+* Made UI test cases
+* Participated in pair programming to aid in the development of ratings
+* Participated in the planning of the video
+* Acted in the video
