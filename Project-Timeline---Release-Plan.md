@@ -38,7 +38,7 @@
 |[US 06.03.01](User-Stories#6.3.1)| Borrower views borrowed books|5|Yes
 |[US 07.01.01](User-Stories#7.1.1)| Borrower return book by scanning|13|Yes
 |[US 08.02.01](User-Stories#8.2.1)| Owner deletes photos attached to book|1|Yes
-|[US 09.02.01](User-Stories#9.2.1)| Borrower views geolocation for handoff|8|No
+|[US 09.02.01](User-Stories#9.2.1)| Borrower views geolocation for handoff|8|Yes
 |[US 10.01.01](User-Stories#10.1.1)| See book rating|8|Yes
 |[US 10.02.01](User-Stories#10.2.1)| Borrower see owner rating|3|Yes
 |[US 10.03.01](User-Stories#10.3.1)| Owner see borrower rating|3|Yes
