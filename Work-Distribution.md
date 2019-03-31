@@ -131,6 +131,12 @@
 <h1 id="part5">Part 5</h4>
 
 ### Luke
+* Editable user profiles
+* Book rating gets pulled from GoodReads
+* Reviewed PR requests
+* Participated in pair programming to aid in displaying of Handoff Location
+* Participated in the planning of the video
+* Acted in the video
 
 ### Bryn
 
