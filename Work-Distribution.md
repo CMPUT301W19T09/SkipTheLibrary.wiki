@@ -161,6 +161,13 @@
 * Acted in the video
 
 ### Felix
+* Reviewed PR requests
+* Edited UI test cases
+* Participated in pair programming in the development of ratings
+* Participated in pair programming in implementation of ratings
+* Created notification UI test cases
+* Participated in the planning of the motivational video
+* Acted in the video
 
 ### Tymoore
 * Assisted in setting up notifications
