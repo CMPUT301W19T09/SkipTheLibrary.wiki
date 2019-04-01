@@ -139,6 +139,11 @@
 * Acted in the video
 
 ### Bryn
+* Pair programmed for notifications
+* Implemented Entity-Control-Boundary pattern for UML diagram
+* Tested PR requests
+* Participated in the planning of the video
+* Acted in the video
 
 ### Gill
 * Displaying Handoff Location
