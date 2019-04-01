@@ -141,6 +141,10 @@
 ### Bryn
 
 ### Gill
+* Displaying Handoff Location
+* Reviewed PR requests
+* Acted in the video
+* Edited the video
 
 ### Logan
 * Reviewed PR requests
